@@ -1,70 +1,74 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=E8500A&height=180&section=header&text=Benyamin%20Mahamed&fontColor=ffffff&fontSize=46&fontAlignY=35" width="100%" alt="Benyamin Mahamed" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b3f73,50:c96a82,100:f5a46c&height=190&section=header&text=Benyamin%20Mahamed&fontColor=fff4e0&fontSize=46&fontAlignY=35&desc=On%20the%20road%20to%20cloud%20and%20infrastructure&descAlignY=58&descSize=18" width="100%" alt="Benyamin Mahamed: on the road to cloud and infrastructure" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=E8500A&center=true&vCenter=true&width=600&lines=Backend+developer;Computer+vision+tinkerer;IT+and+AV+technician;Film+study%2C+but+make+it+code" alt="What I do" />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/benyamin-mahamed)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E8500A?style=for-the-badge&logo=firefox&logoColor=white)](https://benyaminmahamed.netlify.app)
-[![Email](https://img.shields.io/badge/Email-Say_hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:benyaminmahamed@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1F6F6B?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/benyamin-mahamed)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-C96A82?style=for-the-badge&logo=firefox&logoColor=white)](https://benyaminmahamed.netlify.app)
+[![Email](https://img.shields.io/badge/Email-Say_hello-E8855A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:benyaminmahamed@gmail.com)
 
 </div>
 
-## 🏀 Scouting report
-
 ```text
-PLAYER      Benyamin Mahamed
-HOME COURT  London, UK
-DRAFTED     BSc (Hons) Computer Science, 2:1, Westminster '26
-POSITIONS   Backend · Applied AI · IT Support
-STRENGTHS   Debugging live problems, building from scratch
-WORKING ON  Active Directory, film-study tools
+                                              \   |   /
+          __ /\__                               .---.
+       ,~'/_/  \_\'~.                     ---  (     )  ---
+            ||                                   `---'
+~~~~~~~~~~~~||~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+            ||                  ______
+            ||              ___//__|__\___
+            ||             (_   _      _  _)
+____________||_______________(_)________(_)________________________
+   - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ```
 
-## 🔥 Starting five
+## 🌅 The drive so far
 
-### 1️⃣ [Court Vision](https://court-vision-ng9w.onrender.com) · live
-Basketball film study with interactive NBA shot charts. Click a shot, watch that possession. About 50,000 shots across 50 players.
-`Django` `PostgreSQL` `nba_api` `Render`
+I'm a Computer Science graduate (BSc Hons, 2:1, University of Westminster, 2026) based in London. I've been working hands-on in IT while building and running my own software, and I'm heading toward **cloud and infrastructure**.
 
-### 2️⃣ [Lexis](https://github.com/BenyaminMahamed/AI-Research-Assistant) · AI research assistant
-A RAG pipeline built from scratch, with no LangChain. Every answer shows its source chunks and page numbers.
-`Django` `FAISS` `Gemini` `Docker`
+| Stop | What I do there |
+|---|---|
+| **MAC and IT Technician**, Citadel (via TRAC Group) · 2025 to now | Test, decommission and recommission enterprise Windows devices, structured cabling, asset records |
+| **Co-Founder and Lead Developer**, The BluePrint Brief · 2025 to now | Deployment, DNS, email and production debugging for a live platform |
+| **AV and IT Teaching Space Assistant**, Birkbeck · 2026 | First-line support for Extron AV, Panopto, audio and network faults |
 
-### 3️⃣ [The BluePrint Brief](https://theblueprintbrief.com) · live
-Co-founded editorial platform that passed 1,000 users within five months. I own deployment, media, domain, email and production debugging. [Architecture write-up](https://github.com/BenyaminMahamed/blueprint-brief-architecture)
-`Django` `PostgreSQL` `Cloudinary`
+## 🛣️ Under the bonnet
 
-### 4️⃣ [Autonomous Navigation](https://github.com/BenyaminMahamed/FINALYEARPROJECT) · final year project
-Lane following and obstacle detection on a Raspberry Pi 5, for under £200 of hardware. [Watch the demo](https://www.youtube.com/watch?v=ol9_oAe9Ogk)
-`Python` `OpenCV` `Picamera2`
-
-### 5️⃣ [Active Directory Home Lab](https://github.com/BenyaminMahamed/ad-home-lab) · rookie
-A Windows Server domain built in VirtualBox, with account support tickets and the problems I hit along the way.
-`Windows Server` `Active Directory` `DNS`
-
-<details>
-<summary>🎬 <b>Film room: a play I'm proud of</b></summary>
-<br/>
-
-**The problem:** my self-driving car had a 100 to 150 ms delay.
-
-**The read:** it was split across two boards.
-
-**The bucket:** I moved it onto one, then tested it across 10,298 frames.
-
-</details>
-
-## 🧰 Kit bag
+| Area | Tools and skills |
+|---|---|
+| **Infrastructure and identity** | Windows Server, Active Directory and DNS (home lab), Microsoft Entra ID and Intune (training), Microsoft 365 |
+| **Systems and networking** | Linux, Windows 10/11, VPN, Remote Desktop, network diagnostics, structured cabling |
+| **DevOps and hosting** | Docker, Git, GitHub Actions, Render, Neon |
+| **Support and AV** | Device lifecycle, asset and incident logging, Extron, Panopto, Microsoft Teams |
+| **Development** | Python, Django, Django REST Framework, JavaScript, SQL, PostgreSQL, HTML/CSS |
+| **AI and computer vision** | RAG, FAISS, Sentence-Transformers, Gemini API, OpenCV, YOLOv8 |
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,postgres,js,java,docker,git,linux,raspberrypi,opencv" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=windows,linux,docker,githubactions,git,python,django,postgres,js,raspberrypi,opencv" alt="Tech stack" />
 
-<br/><br/>
+</div>
 
-<img src="https://ghchart.rshah.org/E8500A/BenyaminMahamed" alt="Contributions" width="800" />
+## 🏎️ In the garage
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=E8500A&height=100&section=footer" width="100%" alt="" />
+### [Active Directory Home Lab](https://github.com/BenyaminMahamed/ad-home-lab) · on the bench now
+A Windows Server domain in VirtualBox, with an account support ticket and the problems I hit. Next: DHCP, a domain-joined client, Group Policy and PowerShell.
+
+### [The BluePrint Brief](https://theblueprintbrief.com) · live
+A co-founded editorial platform that passed 1,000 users within five months. [Architecture write-up](https://github.com/BenyaminMahamed/blueprint-brief-architecture)
+
+### [Lexis, AI Research Assistant](https://github.com/BenyaminMahamed/AI-Research-Assistant)
+A RAG pipeline built from scratch, where every answer shows its source chunks and page numbers. Containerised with Docker and tested in GitHub Actions.
+
+### [Court Vision](https://court-vision-ng9w.onrender.com) · live
+Film study with interactive NBA shot charts, fed by a resumable Python pipeline of about 50,000 shots.
+
+### [Autonomous Navigation System](https://github.com/BenyaminMahamed/FINALYEARPROJECT)
+Lane following and obstacle detection on a Raspberry Pi 5, tested across 10,298 frames. [Demo video](https://www.youtube.com/watch?v=ol9_oAe9Ogk)
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/E8855A/BenyaminMahamed" alt="Contributions" width="800" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f5a46c,50:c96a82,100:3b3f73&height=130&section=footer&text=Good%20things%20take%20the%20scenic%20route&fontColor=fff4e0&fontSize=20&fontAlignY=70" width="100%" alt="Good things take the scenic route" />
 
 </div>

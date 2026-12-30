@@ -1,74 +1,55 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b3f73,50:c96a82,100:f5a46c&height=190&section=header&text=Benyamin%20Mahamed&fontColor=fff4e0&fontSize=46&fontAlignY=35&desc=On%20the%20road%20to%20cloud%20and%20infrastructure&descAlignY=58&descSize=18" width="100%" alt="Benyamin Mahamed: on the road to cloud and infrastructure" />
+# Benyamin Mahamed
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1F6F6B?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/benyamin-mahamed)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-C96A82?style=for-the-badge&logo=firefox&logoColor=white)](https://benyaminmahamed.netlify.app)
-[![Email](https://img.shields.io/badge/Email-Say_hello-E8855A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:benyaminmahamed@gmail.com)
+<samp>Computer Science Graduate · IT Infrastructure · Backend Engineering · Applied AI</samp>
 
-</div>
+<samp>BSc (Hons) Computer Science, 2:1 — University of Westminster, 2026 — London, UK</samp>
 
-```text
-                                              \   |   /
-          __ /\__                               .---.
-       ,~'/_/  \_\'~.                     ---  (     )  ---
-            ||                                   `---'
-~~~~~~~~~~~~||~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-            ||                  ______
-            ||              ___//__|__\___
-            ||             (_   _      _  _)
-____________||_______________(_)________(_)________________________
-   - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-```
+<br/>
 
-## 🌅 The drive so far
-
-I'm a Computer Science graduate (BSc Hons, 2:1, University of Westminster, 2026) based in London. I've been working hands-on in IT while building and running my own software, and I'm heading toward **cloud and infrastructure**.
-
-| Stop | What I do there |
-|---|---|
-| **MAC and IT Technician**, Citadel (via TRAC Group) · 2025 to now | Test, decommission and recommission enterprise Windows devices, structured cabling, asset records |
-| **Co-Founder and Lead Developer**, The BluePrint Brief · 2025 to now | Deployment, DNS, email and production debugging for a live platform |
-| **AV and IT Teaching Space Assistant**, Birkbeck · 2026 | First-line support for Extron AV, Panopto, audio and network faults |
-
-## 🛣️ Under the bonnet
-
-| Area | Tools and skills |
-|---|---|
-| **Infrastructure and identity** | Windows Server, Active Directory and DNS (home lab), Microsoft Entra ID and Intune (training), Microsoft 365 |
-| **Systems and networking** | Linux, Windows 10/11, VPN, Remote Desktop, network diagnostics, structured cabling |
-| **DevOps and hosting** | Docker, Git, GitHub Actions, Render, Neon |
-| **Support and AV** | Device lifecycle, asset and incident logging, Extron, Panopto, Microsoft Teams |
-| **Development** | Python, Django, Django REST Framework, JavaScript, SQL, PostgreSQL, HTML/CSS |
-| **AI and computer vision** | RAG, FAISS, Sentence-Transformers, Gemini API, OpenCV, YOLOv8 |
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=windows,linux,docker,githubactions,git,python,django,postgres,js,raspberrypi,opencv" alt="Tech stack" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/benyamin-mahamed)
+[![Portfolio](https://img.shields.io/badge/Portfolio-benyaminmahamed.netlify.app-orange?style=for-the-badge&logo=firefox&logoColor=white)](https://benyaminmahamed.netlify.app)
+[![Email](https://img.shields.io/badge/Email-benyaminmahamed%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:benyaminmahamed@gmail.com)
 
 </div>
 
-## 🏎️ In the garage
+<br/>
 
-### [Active Directory Home Lab](https://github.com/BenyaminMahamed/ad-home-lab) · on the bench now
-A Windows Server domain in VirtualBox, with an account support ticket and the problems I hit. Next: DHCP, a domain-joined client, Group Policy and PowerShell.
+> I work hands-on in IT and build backend and AI software — enterprise device moves, RAG pipelines, computer vision systems and editorial platforms serving real users. Building toward cloud and infrastructure.
 
-### [The BluePrint Brief](https://theblueprintbrief.com) · live
-A co-founded editorial platform that passed 1,000 users within five months. [Architecture write-up](https://github.com/BenyaminMahamed/blueprint-brief-architecture)
+<br/>
 
-### [Lexis, AI Research Assistant](https://github.com/BenyaminMahamed/AI-Research-Assistant)
-A RAG pipeline built from scratch, where every answer shows its source chunks and page numbers. Containerised with Docker and tested in GitHub Actions.
+<div align="center"><samp>— EXPERIENCE —</samp></div>
+<br/>
 
-### [Court Vision](https://court-vision-ng9w.onrender.com) · live
-Film study with interactive NBA shot charts, fed by a resumable Python pipeline of about 50,000 shots.
+**MAC and IT Technician (Contract)** — Citadel (via TRAC Group) · May 2025 – present
+Testing, decommissioning and recommissioning enterprise Windows devices, structured cabling and asset records.
 
-### [Autonomous Navigation System](https://github.com/BenyaminMahamed/FINALYEARPROJECT)
-Lane following and obstacle detection on a Raspberry Pi 5, tested across 10,298 frames. [Demo video](https://www.youtube.com/watch?v=ol9_oAe9Ogk)
+**AV & IT Teaching Space Assistant** — Birkbeck, University of London · Sep – Nov 2026
+First-line support for Extron AV, Panopto lecture capture, audio and network faults.
 
-<div align="center">
+<br/>
 
-<img src="https://ghchart.rshah.org/E8855A/BenyaminMahamed" alt="Contributions" width="800" />
+<div align="center"><samp>— NOW BUILDING —</samp></div>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f5a46c,50:c96a82,100:3b3f73&height=130&section=footer&text=Good%20things%20take%20the%20scenic%20route&fontColor=fff4e0&fontSize=20&fontAlignY=70" width="100%" alt="Good things take the scenic route" />
+### [Active Directory Home Lab](https://github.com/BenyaminMahamed/ad-home-lab)
 
-</div>
+A Windows Server 2025 domain in VirtualBox: a domain controller with DNS on an isolated network, an organisational unit, a test user and group, and a written-up account support ticket with the problems I hit.
+
+<samp>Windows Server · Active Directory · DNS · VirtualBox</samp>
+
+*Next up:* DHCP, a domain-joined client, Group Policy and PowerShell user creation.
+
+<br/>
+
+### [Court Vision](https://court-vision-ng9w.onrender.com) — live
+
+A free basketball film-study web app. Two features: a searchable library of basketball actions (pistol, Spain pick-and-roll, horns) mapping named concepts to written breakdowns and key reads — and **interactive NBA shot charts where clicking any shot opens that exact possession's clip on NBA.com**. Built to solve a real problem: when you start studying film you can't name what you're watching, stats sites give you numbers with no film, and pro film tools are paywalled and coach-facing.
+
+Live and in active development.
+
+- **~50,000 shots across 50 players** (2025–26 season), pulled via `nba_api` through a local, resumable, idempotent ingestion pipeline. NBA's API blocks cloud IPs, so ingestion runs locally and the deployed app only reads from the DB — FG% validated against real stats.
+- **Interactive SVG shot charts** rendered from raw court coordinates (orange makes / grey misses), with per-zone shooting splits, a stat strip, season filter, and a dots/zones toggle.
+-

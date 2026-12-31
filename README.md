@@ -2,7 +2,7 @@
 
 # Benyamin Mahamed
 
-<samp>Computer Science Graduate · IT Infrastructure · Backend Engineering · Applied AI</samp>
+<samp>Computer Science Graduate · IT Infrastructure · Cloud · Backend Engineering</samp>
 
 <samp>BSc (Hons) Computer Science, 2:1 — University of Westminster, 2026 — London, UK</samp>
 
@@ -16,7 +16,7 @@
 
 <br/>
 
-> I work hands-on in IT and build backend and AI software — enterprise device moves, RAG pipelines, computer vision systems and editorial platforms serving real users. Building toward cloud and infrastructure.
+> I work hands-on in IT and I'm working towards cloud and infrastructure. I learn by building: a Windows Server lab, automation for Microsoft Entra ID, and the backend and computer vision projects below.
 
 <br/>
 
@@ -32,6 +32,16 @@ First-line support for Extron AV, Panopto lecture capture, audio and network fau
 <br/>
 
 <div align="center"><samp>— NOW BUILDING —</samp></div>
+<br/>
+
+### [Staff Leaver Automation](https://github.com/BenyaminMahamed/staff-leaver-automation)
+
+A PowerShell script that removes access when someone leaves. It reads a staff list and uses Microsoft Graph to disable the account in Entra ID, revoke sign-in sessions, remove group memberships and log each step. It previews by default, and is tested with fictitious users.
+
+<samp>PowerShell · Microsoft Entra ID · Microsoft Graph</samp>
+
+*Next up:* running it daily in Azure Automation.
+
 <br/>
 
 ### [Active Directory Home Lab](https://github.com/BenyaminMahamed/ad-home-lab)
@@ -50,6 +60,4 @@ A free basketball film-study web app. Two features: a searchable library of bask
 
 Live and in active development.
 
-- **~50,000 shots across 50 players** (2025–26 season), pulled via `nba_api` through a local, resumable, idempotent ingestion pipeline. NBA's API blocks cloud IPs, so ingestion runs locally and the deployed app only reads from the DB — FG% validated against real stats.
-- **Interactive SVG shot charts** rendered from raw court coordinates (orange makes / grey misses), with per-zone shooting splits, a stat strip, season filter, and a dots/zones toggle.
--
+- **~50,000 shots across 50
